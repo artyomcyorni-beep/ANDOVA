@@ -59,8 +59,8 @@ st.sidebar.markdown("---")
 st.sidebar.header("🎛️ Bot Stratejisi")
 sma_hizli_p = st.sidebar.slider("Hızlı Ortalama", 5, 50, 20)
 sma_yavas_p = st.sidebar.slider("Yavaş Ortalama", 20, 200, 50)
-macd_onayi = st.sidebar.checkbox("MACD Trend Onayı İste")
-hacim_onayi = st.sidebar.checkbox("Hacim Onayı İste")
+macd_onayi = st.sidebar.checkbox("MACD Trend Onayı İste", key="unique_macd_key_99")
+hacim_onayi = st.sidebar.checkbox("Hacim Onayı İste", key="unique_hacim_key_99")
 
 # --- VERİ ÇEKME FONKSİYONLARI ---
 @st.cache_data
